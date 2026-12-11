@@ -3,7 +3,7 @@
 Site portfolio personnel réalisé dans le cadre du cours **Introduction à la programmation web client** (Collège La Cité).
 
 ## Liens du projet
-- **Site en ligne (GitHub Pages) :** https://github.com/Nesrine-info/Moulla-Nesrine-Portfolio
+- **Site en ligne (GitHub Pages) :** [https://nesrine-info.github.io/Moulla-Nesrine-Portfolio/](https://nesrine-info.github.io/Moulla-Nesrine-Portfolio/)
 - **Dépôt GitHub :** https://github.com/Nesrine-info/Moulla-Nesrine-Portfolio
 
 ## Ouvrir le projet en local
