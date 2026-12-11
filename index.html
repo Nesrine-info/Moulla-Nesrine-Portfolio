@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nesrine Moulla — Portfolio Web</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- 1. En-tête et navigation -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="#accueil" class="logo">Nesrine Moulla</a>
+
+      <button
+        id="menu-toggle"
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Ouvrir le menu de navigation"
+      >
+        Menu
+      </button>
+
+      <nav id="nav-menu" class="navigation" aria-label="Navigation principale">
+        <ul class="nav-liste">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Accueil (héros) -->
+    <section id="accueil" class="section section-heros">
+      <div class="conteneur heros-grille">
+        <div class="heros-texte">
+          <p class="sur-titre">Programmation informatique &amp; Développement Web</p>
+          <h1>Bonjour, je suis <span class="accent">Nesrine Moulla</span></h1>
+          <p class="accroche">
+            Étudiante en programmation informatique au Collège La Cité, je conçois des interfaces web
+            épurées, accessibles et adaptatives en HTML, CSS et JavaScript.
+          </p>
+          <div class="actions-heros">
+            <a href="#projets" class="bouton bouton-principal">Voir mes projets</a>
+            <a href="#contact" class="bouton bouton-secondaire">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="heros-visuel">
+          <img
+            src="assets/hero-illustration.jpg"
+            alt="Illustration de Nesrine codant à son bureau"
+            class="heros-image"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. À propos -->
+    <section id="a-propos" class="section">
+      <div class="conteneur">
+        <h2>À propos</h2>
+        <p>
+          Actuellement étudiante en programmation informatique au Collège La Cité, je développe des
+          compétences solides en développement web front-end, en programmation orientée objet (C#,
+          Kotlin), en modélisation de bases de données SQL ainsi qu'en assurance qualité logicielle.
+          J'accorde une attention particulière à la clarté du code et à l'expérience utilisateur.
+        </p>
+        <p>
+          Rigoureuse et motivée, je suis à la recherche d'un stage ou d'opportunités en
+          développement logiciel ou soutien technique afin de mettre mes acquis en pratique au sein
+          d'une équipe dynamique.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Compétences (6 compétences affichées) -->
+    <section id="competences" class="section section-alternee">
+      <div class="conteneur">
+        <h2>Compétences</h2>
+        <ul class="grille-competences">
+          <li class="carte-competence">HTML5 sémantique &amp; accessibilité</li>
+          <li class="carte-competence">CSS3 (Flexbox, Grid, Design responsive)</li>
+          <li class="carte-competence">JavaScript (DOM, événements, ES6+)</li>
+          <li class="carte-competence">Programmation orientée objet (C# &amp; Kotlin)</li>
+          <li class="carte-competence">Bases de données relationnelles (SQL)</li>
+          <li class="carte-competence">Git, GitHub Pages &amp; Assurance qualité</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Projets (générés et filtrés en JavaScript) -->
+    <section id="projets" class="section">
+      <div class="conteneur">
+        <h2>Projets</h2>
+
+        <div class="filtres-projets" role="group" aria-label="Filtrer les projets par catégorie">
+          <button type="button" class="bouton-filtre actif" data-categorie="tous">Tous</button>
+          <button type="button" class="bouton-filtre" data-categorie="JavaScript">JavaScript</button>
+          <button type="button" class="bouton-filtre" data-categorie="HTML/CSS">HTML / CSS</button>
+          <button type="button" class="bouton-filtre" data-categorie="Application">Application</button>
+        </div>
+
+        <div id="liste-projets" class="grille-projets">
+          <!-- Cartes injectées dynamiquement par js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="contact" class="section section-alternee">
+      <div class="conteneur">
+        <h2>Contact</h2>
+        <p>
+          Vous pouvez m'écrire directement par courriel à
+          <a href="mailto:n.moulla16@gmail.com" class="lien-courriel">n.moulla16@gmail.com</a>
+          ou remplir le formulaire ci-dessous.
+        </p>
+
+        <form id="formulaire-contact" class="formulaire" novalidate>
+          <div class="champ-groupe">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required placeholder="Ex. maglie desjardins">
+          </div>
+
+          <div class="champ-groupe">
+            <label for="courriel">Adresse courriel</label>
+            <input type="email" id="courriel" name="courriel" required placeholder="Ex. magalied@exemple.com">
+          </div>
+
+          <div class="champ-groupe">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+          </div>
+
+          <button type="submit" class="bouton bouton-principal">Envoyer le message</button>
+
+          <p id="message-retour" class="message-retour" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Pied de page -->
+  <footer class="pied-page">
+    <div class="conteneur pied-contenu">
+      <p>&copy; 2026 Nesrine Moulla — Fait avec HTML, CSS et JS</p>
+      <ul class="liens-sociaux">
+        <li><a href="https://github.com/votre-identifiant" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
